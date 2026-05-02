@@ -1,0 +1,138 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iRun Pizza Shop Lahore</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .hero {
+            background-image: linear-gradient(to bottom, #ff9900, #ffa07a);
+            padding: 10rem 0;
+            text-align: center;
+            color: #fff;
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .about {
+            padding: 5rem 0;
+            text-align: center;
+        }
+        .about h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .services {
+            background-color: #f7f7f7;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .services .card {
+            background-color: #fff;
+            padding: 2rem;
+            margin: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contact {
+            padding: 5rem 0;
+            text-align: center;
+        }
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .contact form {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #f7f7f7;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contact form input, .contact form textarea {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+        }
+        .footer {
+            background-color: #333;
+            padding: 2rem 0;
+            text-align: center;
+            color: #fff;
+        }
+        @media only screen and (max-width: 768px) {
+            .hero {
+                padding: 5rem 0;
+            }
+            .about, .services, .contact {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>iRun Pizza Shop Lahore</h1>
+        <p>Best Pizza in Town</p>
+    </section>
+    <section class="about">
+        <h2>About Us</h2>
+        <p>iRun Pizza Shop Lahore is a popular pizza shop in Lahore, known for its delicious and authentic pizzas. Our pizzas are made with the freshest ingredients and are cooked to perfection in our brick oven.</p>
+    </section>
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="card">
+            <h3>Pizza Delivery</h3>
+            <p>We offer fast and reliable pizza delivery service in Lahore. Order now and get your favorite pizza delivered right at your doorstep.</p>
+        </div>
+        <div class="card">
+            <h3>Pizza Catering</h3>
+            <p>We offer pizza catering services for events and parties. Our team will work with you to create a customized menu that fits your needs and budget.</p>
+        </div>
+        <div class="card">
+            <h3>Pizza Making Classes</h3>
+            <p>Learn the art of pizza making with our expert chefs. Our pizza making classes are perfect for pizza lovers who want to learn how to make their own pizzas at home.</p>
+        </div>
+    </section>
+    <section class="contact">
+        <h2>Get in Touch</h2>
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <section class="footer">
+        <p>&copy; 2023 iRun Pizza Shop Lahore. All rights reserved.</p>
+    </section>
+    <script>
+        // Add event listener to the button
+        document.querySelector('button[type="submit"]').addEventListener('click', function(e) {
+            // Prevent default form submission
+            e.preventDefault();
+            // Get the form data
+            var name = document.querySelector('input[type="text"]').value;
+            var email = document.querySelector('input[type="email"]').value;
+            var message = document.querySelector('textarea').value;
+            // Send the form data to the server
+            console.log('Form submitted:', name, email, message);
+        });
+    </script>
+</body>
+</html>
+```
